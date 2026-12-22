@@ -8,7 +8,7 @@ public static class TestHelper
 {
 	public static IFormFile ConvertTestDataToExcel(TestData data)
 	{
-		ExcelPackage.LicenseContext = LicenseContext.NonCommercial;
+		ExcelPackage.License.SetNonCommercialPersonal("ExcelUpload");
 
 		if (data == null || data.People == null || !data.People.Any())
 			throw new ArgumentException("No data available to convert.");
@@ -49,7 +49,7 @@ public static class TestHelper
 
 	public static List<TestData.Person> ReadExcelToList(byte[] excelBytes)
 	{
-		ExcelPackage.LicenseContext = LicenseContext.NonCommercial;
+		ExcelPackage.License.SetNonCommercialPersonal("ExcelUpload");
 
 		var people = new List<TestData.Person>();
 

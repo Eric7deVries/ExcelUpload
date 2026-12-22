@@ -20,7 +20,7 @@ public class ExcelManager : IExcelManager
 
 	public Task<List<dynamic>> ToList(ExcelPackage package)
 	{
-		ExcelPackage.LicenseContext = LicenseContext.NonCommercial;
+		ExcelPackage.License.SetNonCommercialPersonal("ExcelUpload");
 
 		var worksheet = package.Workbook.Worksheets[0];
 		int rowCount = worksheet.Dimension.Rows;

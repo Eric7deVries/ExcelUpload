@@ -9,7 +9,7 @@ public static class ExcelHelper
 		if (data == null || data.Count == 0)
 			throw new ArgumentException("No data available for export.");
 
-		ExcelPackage.LicenseContext = LicenseContext.NonCommercial;
+		ExcelPackage.License.SetNonCommercialPersonal("ExcelUpload");
 
 		using var package = new ExcelPackage();
 		var worksheet = package.Workbook.Worksheets.Add(sheetName);

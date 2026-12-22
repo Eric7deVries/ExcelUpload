@@ -2,7 +2,6 @@
 using ExcelUpload.Core.Managers;
 using ExcelUpload.Core.Providers;
 using ExcelUpload.Services;
-using Microsoft.OpenApi.Models;
 using System.Reflection;
 
 namespace ExcelUpload
